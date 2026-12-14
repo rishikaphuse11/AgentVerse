@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+**/venv/
+**/.venv/
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+tmp/
+output/
